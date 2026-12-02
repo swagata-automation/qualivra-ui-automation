@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -46,6 +48,7 @@ jobs:
           name: smoke-reports
           path: reports/
           retention-days: 14
+          if-no-files-found: ignore
 
   regression:
     needs: smoke
@@ -63,6 +66,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -91,3 +96,4 @@ jobs:
           name: reports-${{ matrix.browser }}
           path: reports/
           retention-days: 14
+          if-no-files-found: ignore
