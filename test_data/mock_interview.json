@@ -1,0 +1,62 @@
+{
+  "experience_bands": [
+    {
+      "id": "0-3 years",
+      "title": "0–3 years",
+      "subtitle": "Foundation & first automation role"
+    },
+    {
+      "id": "3-5 years",
+      "title": "3–5 years",
+      "subtitle": "Automation Engineer"
+    },
+    {
+      "id": "5-8 years",
+      "title": "5–8 years",
+      "subtitle": "Senior Automation / Quality Engineer"
+    },
+    {
+      "id": "8-15 years",
+      "title": "8–15 years",
+      "subtitle": "Lead / Staff / Quality Architect"
+    },
+    {
+      "id": "15-20 years",
+      "title": "15–20 years",
+      "subtitle": "Principal / Architect / Quality Executive"
+    }
+  ],
+  "roles": [
+    "QA Automation Engineer",
+    "SDET",
+    "Senior QA Automation Engineer",
+    "Lead / Staff QA Engineer",
+    "QA Architect"
+  ],
+  "rounds": [
+    "Mixed technical",
+    "High-level flow",
+    "Medium-level",
+    "Coding",
+    "Time complexity",
+    "Space complexity",
+    "API testing",
+    "UI automation",
+    "Framework design",
+    "SQL & data",
+    "Debugging",
+    "System design",
+    "Architecture level",
+    "Framework level",
+    "Product company scenarios",
+    "Service company scenarios",
+    "Deep-dive & tricky",
+    "Leadership / behavioral"
+  ],
+  "durations": [
+    15,
+    30,
+    45,
+    60
+  ]
+}

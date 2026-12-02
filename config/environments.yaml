@@ -1,0 +1,30 @@
+# Environment profiles. Precedence (highest wins):
+#   1. CLI flags            --qa-env / --qa-base-url / --qa-browser / --qa-headed ...
+#   2. Environment vars     QA_ENV, QA_BASE_URL, QA_BROWSER, QA_HEADLESS ...
+#   3. .env file            (copy .env.example)
+#   4. This file            (profile selected by QA_ENV)
+#   5. Defaults in framework/config.py
+default:
+  browser: chromium
+  headless: true
+  viewport: { width: 1440, height: 900 }
+  locale: en-US
+  timezone_id: Asia/Kolkata
+  default_timeout_ms: 10000      # actions (click, fill...)
+  expect_timeout_ms: 7000        # web-first assertions
+  navigation_timeout_ms: 30000
+  slow_mo_ms: 0
+  trace: retain-on-failure       # off | on | retain-on-failure
+  video: retain-on-failure       # off | on | retain-on-failure
+  screenshot: only-on-failure    # off | on | only-on-failure
+  console_error_ignore_patterns:
+    - "favicon"
+
+environments:
+  local:
+    base_url: http://localhost:3000
+  staging:
+    base_url: https://qualivra-automation.vercel.app
+  production:
+    base_url: https://qualivra-automation.vercel.app
+    headless: true

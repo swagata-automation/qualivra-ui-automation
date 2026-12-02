@@ -1,0 +1,8 @@
+-r requirements.txt
+# Parallel runs, retries, HTML report, linting, typing
+pytest-xdist>=3.5
+pytest-rerunfailures>=14.0
+pytest-html>=4.1
+ruff>=0.5
+mypy>=1.10
+types-PyYAML

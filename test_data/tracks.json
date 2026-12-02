@@ -1,0 +1,92 @@
+[
+  {
+    "id": "python",
+    "label": "Python for Testers",
+    "short": "Python",
+    "icon": "🐍",
+    "lesson_count": 39,
+    "first_lesson_id": 101,
+    "first_lesson_title": "Data Types",
+    "last_lesson_title": "System Design Interview Framework"
+  },
+  {
+    "id": "pytest",
+    "label": "pytest for Testers",
+    "short": "pytest",
+    "icon": "🧪",
+    "lesson_count": 30,
+    "first_lesson_id": 201,
+    "first_lesson_title": "Your first pytest test",
+    "last_lesson_title": "pytest capstone"
+  },
+  {
+    "id": "api",
+    "label": "API Automation",
+    "short": "API",
+    "icon": "🔌",
+    "lesson_count": 30,
+    "first_lesson_id": 301,
+    "first_lesson_title": "What is an API?",
+    "last_lesson_title": "API capstone: payment flow"
+  },
+  {
+    "id": "web-automation",
+    "label": "Web Automation",
+    "short": "Web",
+    "icon": "🌐",
+    "lesson_count": 50,
+    "first_lesson_id": 401,
+    "first_lesson_title": "What is Web Automation?",
+    "last_lesson_title": "Web Automation Interview Mastery"
+  },
+  {
+    "id": "playwright",
+    "label": "Playwright",
+    "short": "Playwright",
+    "icon": "🎭",
+    "lesson_count": 48,
+    "first_lesson_id": 901,
+    "first_lesson_title": "What is Playwright?",
+    "last_lesson_title": "Playwright capstone"
+  },
+  {
+    "id": "framework",
+    "label": "Automation Framework",
+    "short": "Framework",
+    "icon": "🏗️",
+    "lesson_count": 33,
+    "first_lesson_id": 501,
+    "first_lesson_title": "Framework Thinking",
+    "last_lesson_title": "Framework capstone"
+  },
+  {
+    "id": "sql",
+    "label": "SQL for Testers",
+    "short": "SQL",
+    "icon": "🗄️",
+    "lesson_count": 30,
+    "first_lesson_id": 601,
+    "first_lesson_title": "SQL for Testers: Tables & SELECT",
+    "last_lesson_title": "SQL interview master lab"
+  },
+  {
+    "id": "devtools",
+    "label": "Git, Linux & CI/CD",
+    "short": "DevTools",
+    "icon": "🛠️",
+    "lesson_count": 30,
+    "first_lesson_id": 701,
+    "first_lesson_title": "Git Basics",
+    "last_lesson_title": "End-to-end QA pipeline"
+  },
+  {
+    "id": "interview",
+    "label": "Interview Lab",
+    "short": "Interview",
+    "icon": "🎯",
+    "lesson_count": 30,
+    "first_lesson_id": 801,
+    "first_lesson_title": "Explain Your Automation Framework",
+    "last_lesson_title": "Interview capstone"
+  }
+]

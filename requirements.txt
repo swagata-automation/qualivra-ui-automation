@@ -1,0 +1,6 @@
+# Runtime / test dependencies (all that is needed to run the suite)
+playwright>=1.48
+pytest>=8.0
+pydantic>=2.5
+PyYAML>=6.0
+python-dotenv>=1.0

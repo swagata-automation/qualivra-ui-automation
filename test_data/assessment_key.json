@@ -1,0 +1,236 @@
+[
+  {
+    "id": "py-1",
+    "topic": "Python",
+    "difficulty": "Easy",
+    "question": "An API returns a list of users. Which Python type is most natural for the whole collection?",
+    "options": [
+      "list",
+      "bool",
+      "int",
+      "None"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "py-2",
+    "topic": "Python",
+    "difficulty": "Medium",
+    "question": "Why would a tester use a function in automation?",
+    "options": [
+      "To reuse a test action",
+      "To make the browser faster",
+      "To replace assertions",
+      "To avoid all test data"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "py-3",
+    "topic": "Python",
+    "difficulty": "Hard",
+    "question": "What is a strong reason to catch an exception around an API call?",
+    "options": [
+      "To hide every failure",
+      "To handle an expected failure path and preserve useful diagnostics",
+      "To make all tests pass",
+      "To remove assertions"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pt-1",
+    "topic": "pytest",
+    "difficulty": "Easy",
+    "question": "What does an assertion do in a test?",
+    "options": [
+      "Checks an expected condition",
+      "Starts Git",
+      "Creates a database",
+      "Opens a browser automatically"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pt-2",
+    "topic": "pytest",
+    "difficulty": "Medium",
+    "question": "What is a fixture mainly used for?",
+    "options": [
+      "Reusable test setup or test resources",
+      "Renaming tests",
+      "Writing CSS",
+      "Publishing a website"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pt-3",
+    "topic": "pytest",
+    "difficulty": "Hard",
+    "question": "Why is parametrization useful?",
+    "options": [
+      "It runs one test against multiple data sets",
+      "It deletes failed tests",
+      "It replaces version control",
+      "It guarantees no flaky tests"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "api-1",
+    "topic": "API",
+    "difficulty": "Easy",
+    "question": "A successful GET returns HTTP 200. What should a tester do next?",
+    "options": [
+      "Assume the API is correct",
+      "Validate the response body and important headers",
+      "Only check the browser",
+      "Delete the response"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "api-2",
+    "topic": "API",
+    "difficulty": "Medium",
+    "question": "Which method is commonly used to partially update a resource?",
+    "options": [
+      "GET",
+      "PATCH",
+      "TRACE",
+      "HEAD"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "api-3",
+    "topic": "API",
+    "difficulty": "Hard",
+    "question": "Why should negative API tests be part of an automation suite?",
+    "options": [
+      "They prove the API rejects invalid or unauthorized requests correctly",
+      "They make tests slower",
+      "They remove authentication",
+      "They only test UI colors"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "web-1",
+    "topic": "Web",
+    "difficulty": "Easy",
+    "question": "Why does a browser automation test need a locator?",
+    "options": [
+      "To identify the element it should interact with",
+      "To compile Python",
+      "To create a Git branch",
+      "To store SQL"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "web-2",
+    "topic": "Web",
+    "difficulty": "Medium",
+    "question": "What is usually better than sleep(5) for a dynamic page?",
+    "options": [
+      "Wait for a meaningful condition",
+      "Always sleep for 30 seconds",
+      "Refresh repeatedly",
+      "Ignore the element"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "web-3",
+    "topic": "Web",
+    "difficulty": "Hard",
+    "question": "What problem does Page Object Model help solve?",
+    "options": [
+      "It centralizes page interactions and reduces duplicated locator logic",
+      "It replaces testing",
+      "It makes every test one line",
+      "It removes browsers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sql-1",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "question": "Which clause filters rows before grouping?",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "JOIN",
+      "DROP"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sql-2",
+    "topic": "SQL",
+    "difficulty": "Medium",
+    "question": "A UI shows an order total that looks wrong. What is a useful DB test?",
+    "options": [
+      "Query the order and its line items and compare the calculated total",
+      "Change production data",
+      "Only inspect the logo",
+      "Skip the backend"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sql-3",
+    "topic": "SQL",
+    "difficulty": "Hard",
+    "question": "Why should automated DB checks generally avoid destructive queries?",
+    "options": [
+      "Tests should protect shared environments and preserve data",
+      "DELETE is never valid SQL",
+      "SELECT cannot be automated",
+      "Databases cannot be tested"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "fw-1",
+    "topic": "Framework",
+    "difficulty": "Easy",
+    "question": "What is the main benefit of central configuration?",
+    "options": [
+      "It avoids hard-coding environment details in every test",
+      "It removes assertions",
+      "It makes tests manual",
+      "It replaces Git"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "fw-2",
+    "topic": "Framework",
+    "difficulty": "Medium",
+    "question": "What should good logging help you answer after a failed test?",
+    "options": [
+      "What happened, where it happened, and with which test data",
+      "Who designed the logo",
+      "How to skip all tests",
+      "Why Git exists"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "fw-3",
+    "topic": "Framework",
+    "difficulty": "Hard",
+    "question": "What is a strong response to a flaky-test problem?",
+    "options": [
+      "Identify the source, collect evidence, fix synchronization/state issues, and monitor recurrence",
+      "Retry forever until green",
+      "Delete the test",
+      "Ignore it in CI"
+    ],
+    "correct": 0
+  }
+]

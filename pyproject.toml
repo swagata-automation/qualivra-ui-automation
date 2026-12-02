@@ -1,0 +1,24 @@
+[project]
+name = "qualivra-ui-automation"
+version = "1.0.0"
+description = "Industry-grade UI automation framework (Python + Playwright + pytest) for the Qualivra QA Automation Academy"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config --junitxml=reports/junit.xml"
+filterwarnings = ["error::pytest.PytestUnraisableExceptionWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PT"]
+ignore = ["PT011"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+check_untyped_defs = true
