@@ -1,49 +1,93 @@
 name: UI tests
 
 on:
-  push: { branches: [main] }
+  push:
+    branches: [main]
   pull_request:
-  schedule: [{ cron: "0 2 * * *" }]        # nightly full regression
+  schedule:
+    - cron: "0 2 * * *"
   workflow_dispatch:
-    inputs:
-      base_url: { description: "App URL to test", required: false }
 
 concurrency:
   group: ui-tests-${{ github.ref }}
   cancel-in-progress: true
 
 env:
-  QA_ENV: production                        # profile in config/environments.yaml
- # QA_BASE_URL: ${{ github.event.inputs.base_url }}
+  QA_ENV: production
 
 jobs:
   smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-dev.txt }
-      - run: pip install -r requirements-dev.txt && python -m playwright install --with-deps chromium
-      - run: pytest -m smoke -n auto --reruns 1
-      - uses: actions/upload-artifact@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements-dev.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run smoke tests
+        run: pytest -m smoke -n auto --reruns 1
+
+      - name: Upload smoke reports
         if: always()
-        with: { name: smoke-reports, path: reports/, retention-days: 14 }
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-reports
+          path: reports/
+          retention-days: 14
 
   regression:
     needs: smoke
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
     strategy:
       fail-fast: false
       matrix:
-        browser: [chromium, firefox, webkit]
+        browser:
+          - chromium
+          - firefox
+          - webkit
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-dev.txt }
-      - run: pip install -r requirements-dev.txt && python -m playwright install --with-deps ${{ matrix.browser }}
-      - run: pytest -n auto --reruns 1 --qa-browser ${{ matrix.browser }} --html=reports/report-${{ matrix.browser }}.html --self-contained-html
-      - uses: actions/upload-artifact@v4
-        if: always()                        # failure traces/videos/screenshots live in reports/artifacts
-        with: { name: reports-${{ matrix.browser }}, path: reports/, retention-days: 14 }
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements-dev.txt
+          python -m playwright install --with-deps ${{ matrix.browser }}
+
+      - name: Run regression tests
+        run: |
+          pytest -n auto \
+            --reruns 1 \
+            --qa-browser ${{ matrix.browser }} \
+            --html=reports/report-${{ matrix.browser }}.html \
+            --self-contained-html
+
+      - name: Upload regression reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports-${{ matrix.browser }}
+          path: reports/
+          retention-days: 14
