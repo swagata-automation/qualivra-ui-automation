@@ -1,4 +1,5 @@
 # Qualivra UI Automation Framework
+[![UI tests](https://github.com/swagata-automation/qualivra-ui-automation/actions/workflows/ui-tests.yml/badge.svg)](https://github.com/swagata-automation/qualivra-ui-automation/actions/workflows/ui-tests.yml)
 
 Python · Playwright · pytest — a maintainable UI test framework for the **Qualivra-Automation / QA Automation Academy** web app.
 
